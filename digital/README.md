@@ -1,4 +1,4 @@
-# Jopism Digital
+# Jopism Digital Solutions
 
 A standalone bilingual landing page for Jopism's digital services.
 
@@ -11,7 +11,8 @@ French is the default (`index.html`); English is available at `en.html`.
 The EN/FR navigation links switch between the complete pages without
 JavaScript. Keep both versions in sync when changing content. All contact
 buttons in each language open `mailto:info@jopism.com`.
-The header wordmark is bundled in `assets/` as WebP with a PNG fallback.
+The Jopism Digital Solutions logo is bundled in `assets/` as WebP and is used
+in the header, hero, favicon, and footer of both language versions.
 
 The page introduces the independent side project, identifies Marché Laflamme
 as a first client project in progress without results or screenshots, and
